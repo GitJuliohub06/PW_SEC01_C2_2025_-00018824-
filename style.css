@@ -1,0 +1,98 @@
+
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+}
+
+div#wrap {
+  display: flex;
+}
+
+h1#Encabezado {
+  text-align: center;
+  margin: 20px ;
+}
+
+div.titulos_contenedores {
+  padding: 10px;
+  min-width: 300px;
+}
+
+
+div#Contenido_libro_contenedor {
+  display: flex;
+  flex-direction: column;
+}
+
+div#Contenido_libro_contenedor h2 {
+  margin-bottom: 10px;
+}
+
+.columnas_contenido {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+
+#texto_principal {
+  flex: 1;
+  margin: 0;
+  text-align: justify;
+}
+
+
+.columna_derecha {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#texto_secundario1,
+#texto_secundario2 {
+  margin: 0;
+  text-align: justify;
+}
+
+.titulos {
+  color: #333333;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+p {
+  line-height: 1.6;
+  text-align: justify;
+}
+
+button {
+  background-color: #1e2227;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #171a1d;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+#contenedor_botones {
+    align-content: center;
+    text-align: center;
+     
+}
